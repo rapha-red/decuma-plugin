@@ -1,0 +1,7 @@
+{
+  "name": "decuma",
+  "displayName": "Decuma",
+  "version": "0.1.0",
+  "description": "Operate Decuma (German bookkeeping and tax) as an agent: skills and the tax-domain knowledge base they read.",
+  "author": { "name": "Decuma" }
+}

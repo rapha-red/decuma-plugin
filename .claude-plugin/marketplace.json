@@ -1,0 +1,7 @@
+{
+  "name": "decuma-marketplace",
+  "owner": { "name": "Decuma" },
+  "plugins": [
+    { "name": "decuma", "source": "./", "description": "Skills and knowledge base for operating Decuma" }
+  ]
+}

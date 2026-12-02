@@ -1,0 +1,142 @@
+---
+type: Legal Rule
+title: StBerG Selbstbucher-Grenze
+description: Warum eine GmbH ihre Buchführung und Steuererklärungen ohne Steuerberater erledigen darf (Hilfeleistung in Steuersachen ist nur die Tätigkeit in fremden Angelegenheiten, § 2 Abs. 2 StBerG), mit dem Wortlaut der §§ 2 bis 6 StBerG in der seit 01.09.2026 geltenden Fassung, den Aussagen, die auf der alten Fassung beruhten, der Grenze zu fremden Angelegenheiten (verbundene Gesellschaften, Kontieren, Software für Dritte) und dem, was ein Buchhalter nach § 6 Abs. 1 Nr. 1 StBerG für Dritte tun darf (laufend als Art der Tätigkeit, Nachbuchen vergangener Monate, Kontenplan ja, Eröffnungsbilanz, Abschluss und Umsatzsteuer-Voranmeldung nein); öffnen, bevor eine Tätigkeit für eine andere Person oder Gesellschaft als die eigene übernommen wird.
+tags: [recht, stberg, selbstbucher, grundlage, hilfeleistung-in-steuersachen, 2026]
+status: stable
+---
+
+# StBerG Selbstbucher-Grenze
+
+## Ergebnis
+- Hilfeleistung in Steuersachen ist jede Tätigkeit in fremden Angelegenheiten, sobald sie eine rechtliche Prüfung des Einzelfalls erfordert (§ 2 Abs. 2 StBerG). Wer seine eigenen Steuerangelegenheiten erledigt, leistet keine Hilfeleistung in Steuersachen; Befugniserfordernis und Verbot (§ 2 Abs. 1, § 5 Abs. 1 StBerG) greifen dann nicht.
+- Erledigt eine GmbH ihre Buchführung und ihre Erklärungen durch ihren Geschäftsführer, handelt sie selbst in eigenen Angelegenheiten (§ 35 Abs. 1 Satz 1 GmbHG, § 34 Abs. 1 Satz 1 AO). Die Beteiligung an einer Gesellschaft macht deren Steuerangelegenheiten nicht zu eigenen (BFH, II B 111/10).
+- Für Dritte sind das Anlegen von Kontenplänen, das Buchen laufender Geschäftsvorfälle, die laufende Lohnabrechnung und die Lohnsteuer-Anmeldung vom Verbot nur ausgenommen, soweit sie in der Verantwortung einer Person mit der Ausbildung und Praxis nach § 6 Abs. 1 Nr. 1 StBerG liegen.
+- Abschlussbuchungen, Jahresabschluss und Umsatzsteuer-Voranmeldung sind davon nicht gedeckt, die Voranmeldung auch nicht, wenn die Software sie automatisch erzeugt (BFH, II R 22/15); erlaubt bleibt die bloße Übermittlung.
+
+Stand: Steuerberatungsgesetz, zuletzt geändert durch Artikel 1 des Neunten Gesetzes zur Änderung von Vorschriften im Steuerberatungsrecht sowie im Steuerrecht vom 29.06.2026 (BGBl. 2026 I Nr. 197). Die hier zitierten §§ 2 und 4 bis 7 gelten in dieser Fassung seit 01.09.2026 (Artikel 13 Abs. 1 des Gesetzes). Wortlaut am 23.11.2026 bei gesetze-im-internet.de abgerufen.
+
+## Die Norm
+§ 2 StBerG, Geschäftsmäßige Hilfeleistung:
+
+> (1) Die Hilfeleistung in Steuersachen darf geschäftsmäßig nur von Personen und Vereinigungen ausgeübt werden, die hierzu befugt sind. Dies gilt ohne Unterschied für hauptberufliche, nebenberufliche, entgeltliche oder unentgeltliche Tätigkeiten und dient dem Schutz der Rechtsuchenden, des Rechtsverkehrs und der Rechtsordnung vor unqualifizierter Hilfeleistung in Steuersachen.
+>
+> (2) Hilfeleistung in Steuersachen ist jede Tätigkeit **in fremden Angelegenheiten** im Anwendungsbereich dieses Gesetzes, sobald sie eine rechtliche Prüfung des Einzelfalls erfordert.
+>
+> (3) Nicht als Hilfeleistung in Steuersachen gelten
+> 1. die Erstattung wissenschaftlicher Gutachten und
+> 2. die Durchführung mechanischer Arbeitsgänge bei der Führung von Büchern und Aufzeichnungen, die für die Besteuerung von Bedeutung sind.
+>
+> Satz 1 Nummer 2 gilt nicht für das Kontieren von Belegen und das Erteilen von Buchungsanweisungen.
+
+Weitere Vorschriften, auf die es ankommt:
+
+- § 1 Abs. 2 Nr. 2 StBerG: Die Hilfeleistung in Steuersachen umfasst auch „die Hilfeleistung bei der Führung von Büchern und Aufzeichnungen sowie bei der Aufstellung von Abschlüssen, die für die Besteuerung von Bedeutung sind“.
+- § 3 Satz 1 StBerG: „Zur geschäftsmäßigen Hilfeleistung in Steuersachen sind befugt“: nach Nr. 1 „Steuerberater, Steuerbevollmächtigte, Rechtsanwälte, niedergelassene europäische Rechtsanwälte, Wirtschaftsprüfer und vereidigte Buchprüfer“, nach Nr. 2 und 3 deren Berufsausübungs- und Prüfungsgesellschaften.
+- § 4 StBerG: Lohnsteuerhilfevereine dürfen ihren Mitgliedern helfen, nicht aber, „wenn das Mitglied Einkünfte aus Land- und Forstwirtschaft, aus Gewerbebetrieb oder aus selbständiger Arbeit erzielt oder umsatzsteuerpflichtige Umsätze ausführt“ (Abs. 3 Satz 1).
+- § 5 Abs. 1 Satz 1 StBerG: Andere als die nach § 3 Satz 1 und den dort aufgezählten weiteren Vorschriften Befugten „dürfen nicht geschäftsmäßig Hilfe in Steuersachen leisten“. Abs. 2: Bei Verdacht eines Verstoßes informieren Finanzbehörden und Steuerberaterkammern die für das Bußgeldverfahren nach § 20 Abs. 1 Nr. 1 des Rechtsdienstleistungsgesetzes zuständige Stelle.
+- § 6 Abs. 1 StBerG: „Das aus den §§ 2 und 5 folgende Verbot gilt nicht für“ nach Nr. 1 „das Anlegen von Kontenplänen, das Buchen laufender Geschäftsvorfälle, die laufende Lohnabrechnung und das Fertigen der Lohnsteuer-Anmeldung, soweit das Erbringen dieser Tätigkeiten in der Verantwortung von Personen liegt, die nach Bestehen der Abschlussprüfung in einem kaufmännischen Ausbildungsberuf oder nach Erwerb einer gleichwertigen Vorbildung mindestens drei Jahre auf dem Gebiet des Buchhaltungswesens in einem Umfang von mindestens 16 Wochenstunden praktisch tätig gewesen sind“, und nach Nr. 2 für „die geschäftsmäßige Hilfeleistung in Steuersachen, die nicht im Zusammenhang mit einer entgeltlichen Tätigkeit steht (unentgeltliche geschäftsmäßige Hilfeleistung in Steuersachen)“.
+- § 6 Abs. 2 StBerG: Wer unentgeltlich anderen als Angehörigen (§ 15 AO) hilft, muss sicherstellen, dass die Hilfe durch oder unter Anleitung einer der dort genannten Personen erbracht wird (unter anderem eine zur unbeschränkten Hilfeleistung befugte Person oder eine Person mit Befähigung zum Richteramt).
+
+## Was sich 2026 geändert hat
+- Artikel 1 Nr. 2 des Gesetzes vom 29.06.2026: In § 2 Abs. 1 Satz 2 „Rechtssuchenden“ durch „Rechtsuchenden“ ersetzt; „Absatz 2 wird durch die folgenden Absätze 2 und 3 ersetzt“. Absatz 3 (wissenschaftliche Gutachten, mechanische Arbeitsgänge, Rückausnahme für Kontieren und Buchungsanweisungen) steht damit neu in § 2.
+- Artikel 1 Nr. 4: „Die §§ 4 bis 7 werden durch die folgenden §§ 4 bis 7 ersetzt“. § 4 regelt die Lohnsteuerhilfevereine; die Inhaltsübersicht führt seitdem zusätzlich die §§ 4a bis 4e (Vereine von Land- und Forstwirten, Berufs- und Interessenvereinigungen, öffentliche Stellen und Notare, Spediteure, Nebenleistungen). § 6 hat den oben zitierten Inhalt.
+- Inkrafttreten: Artikel 13 Abs. 1, „am 1. September 2026“; die Ausnahmen in Abs. 2 bis 4 betreffen andere Nummern.
+- Vorherige Fassung des § 2 Abs. 2 (01.08.2022 bis 31.08.2026, nach der Fassungssynopse bei buzer.de, Sekundärquelle, und wortgleich im Gesetzentwurf BT-Drs. 19/27670, Artikel 1 Nr. 2): „Geschäftsmäßige Hilfeleistung in Steuersachen ist jede Tätigkeit in fremden Angelegenheiten im Anwendungsbereich dieses Gesetzes, sobald sie eine rechtliche Prüfung des Einzelfalls erfordert.“ Die neue Fassung definiert die „Hilfeleistung in Steuersachen“, nicht mehr die „geschäftsmäßige“.
+
+## Die Rechtsfolge
+Entscheidend sind die Worte „in fremden Angelegenheiten“; sie stehen unverändert in § 2 Abs. 2 StBerG. Wer seine eigenen Steuerangelegenheiten erledigt, leistet keine Hilfeleistung in Steuersachen; das Befugniserfordernis des § 2 Abs. 1 und das Verbot des § 5 Abs. 1 StBerG greifen dann nicht.
+
+- Den Anwendungsbereich bestimmt § 1 StBerG nach Steuerarten und Tätigkeiten. Eigene Angelegenheiten erfüllen die Definition der Hilfeleistung in § 2 Abs. 2 StBerG nicht.
+- [Zur alten Fassung ergangen] BFH, Beschluss vom 08.10.2010, II B 111/10: „Zutreffend ist allerdings der Ausgangspunkt der Klägerin, dass die Erledigung eigener Steuerangelegenheiten keine Hilfeleistung in Steuersachen i.S. des § 1 StBerG darstellt“. Der Beschluss nennt § 1 StBerG in der damaligen Fassung, nicht § 2 Abs. 2; welchen Wortlaut § 2 im Jahr 2010 hatte, wurde nicht abgerufen. Das Ergebnis steht heute im Gesetzeswortlaut selbst.
+- Derselbe Beschluss zieht die Grenze eng (Leitsatz 2): „Die Steuerangelegenheiten einer Kapitalgesellschaft können nur unter besonderen Voraussetzungen zugleich als eigene Steuerangelegenheiten von deren Gesellschaftern angesehen werden.“ Ob eine eigene oder fremde Angelegenheit vorliegt, richtet sich danach, „in wessen wirtschaftlichem Interesse die Besorgung der Angelegenheit liegt“; ein „lediglich mittelbares Eigeninteresse“ genügt nicht.
+
+Die GmbH ist eine eigene juristische Person. Erledigt sie ihre Buchführung und ihre Erklärungen durch ihren Geschäftsführer, handelt sie selbst in eigenen Angelegenheiten: Der Geschäftsführer handelt als ihr Organ, nicht als Dritter. Das ist der Selbstbucher-Status. Für den Geschäftsführer stützt das Gesetz es ausdrücklich: Die Gesellschaft „wird durch die Geschäftsführer gerichtlich und außergerichtlich vertreten“ (§ 35 Abs. 1 Satz 1 GmbHG), und die gesetzlichen Vertreter juristischer Personen „haben deren steuerliche Pflichten zu erfüllen“ (§ 34 Abs. 1 Satz 1 AO).
+
+## Was ohne Genehmigung, Anzeige oder Qualifikation erlaubt ist
+Für die eigene Gesellschaft, als Folge aus § 2 Abs. 2 StBerG (keine fremde Angelegenheit), nicht aus einer ausdrücklichen Erlaubnisnorm:
+
+- laufende Buchführung
+- Umsatzsteuer-Voranmeldung, Zusammenfassende Meldung, OSS-Meldung
+- Körperschaftsteuer-, Gewerbesteuer- und Umsatzsteuer-Jahreserklärung
+- Aufstellung des Jahresabschlusses
+- Übermittlung der E-Bilanz nach § 5b EStG
+- Offenlegung oder Hinterlegung nach § 325 HGB
+
+Diese Liste hing nicht an der alten Formulierung des § 2 und gilt unverändert.
+
+## Was eine Steuerberater- oder Wirtschaftsprüfer-Unterschrift erfordert
+Eine Abschlussprüfung ist Pflicht für Kapitalgesellschaften, „die nicht kleine im Sinne des § 267 Abs. 1 sind“ (§ 316 Abs. 1 Satz 1 HGB), also ab mittelgroßer Kapitalgesellschaft (Schwellen: [Größenklassen nach §§ 267, 267a HGB](groessenklassen-hgb.md)).
+
+## Die Grenze
+Diese Argumentation trägt **ausschließlich für die eigenen Angelegenheiten der handelnden Person oder Gesellschaft**. Sobald ein Werkzeug, ein Dienst oder eine Auswertung Dritten dient, geht es um fremde Angelegenheiten, und die Prüfung beginnt von vorn.
+
+- Die Beteiligung an einer Gesellschaft macht deren Steuerangelegenheiten nicht zu eigenen (BFH, Leitsatz 2 oben; in den Gründen zum Rechtsdienstleistungsgesetz: „Eine bloße Beteiligung einer Kapitalgesellschaft an einer anderen reicht danach nicht aus“). Ob eine Holding die Buchführung und die Erklärungen ihrer Tochtergesellschaft erledigen darf, ob ein Gesellschafter ohne Organstellung das für seine Gesellschaft tun darf und ob eine umsatzsteuerliche Organschaft (Umsatzsteuerliche Organschaft) daran etwas ändert, ist eine Rechtsfrage des Einzelfalls. Handelt dagegen dieselbe natürliche Person als Geschäftsführer jeder der Gesellschaften, erledigt jede Gesellschaft ihre eigenen Angelegenheiten durch ihr Organ (§ 35 Abs. 1 GmbHG, § 34 Abs. 1 AO, wie im Abschnitt „Die Rechtsfolge“).
+- Buchführung für Dritte: Die „Durchführung mechanischer Arbeitsgänge“ ist keine Hilfeleistung, „das Kontieren von Belegen und das Erteilen von Buchungsanweisungen“ dagegen schon (§ 2 Abs. 3 StBerG). Das Buchen laufender Geschäftsvorfälle, die laufende Lohnabrechnung und die Lohnsteuer-Anmeldung für Dritte sind vom Verbot nur ausgenommen, soweit sie in der Verantwortung einer Person mit der in § 6 Abs. 1 Nr. 1 StBerG genannten Ausbildung und Praxis liegen. Die Umsatzsteuer-Voranmeldung, Jahreserklärungen und der Jahresabschluss für Dritte nennt § 6 Abs. 1 Nr. 1 nicht.
+- Unentgeltliche Hilfe für Dritte ist vom Verbot ausgenommen (§ 6 Abs. 1 Nr. 2 StBerG), außerhalb des Angehörigenkreises aber nur mit der Anleitung nach § 6 Abs. 2 StBerG.
+- Software für Dritte: Ob die Bereitstellung einer Software, die Belege kontiert, Buchungen vorschlägt oder Erklärungen erzeugt, eine „Tätigkeit in fremden Angelegenheiten“ ist, die eine „rechtliche Prüfung des Einzelfalls“ erfordert, oder ein Werkzeug, mit dem der Nutzer seine eigenen Angelegenheiten erledigt, behandelt dieses Dokument nicht; es beschreibt nur, was jemand in eigenen Angelegenheiten selbst erledigen darf.
+
+## Buchführung für Dritte nach § 6 Abs. 1 Nr. 1 StBerG, auch rückwirkend
+Frage (Stand 27.11.2026): Darf ein Dienst, der für andere Unternehmen bucht und in der Verantwortung einer Person mit der Qualifikation des § 6 Abs. 1 Nr. 1 StBerG steht (kaufmännische Abschlussprüfung oder gleichwertige Vorbildung, danach mindestens drei Jahre Buchhaltungspraxis mit mindestens 16 Wochenstunden), unerledigte vergangene Monate oder ein vergangenes Jahr nachbuchen („Aufholen“)? Und was gilt für Kontenplan, Eröffnungsbilanz, Abschlussbuchungen und Umsatzsteuer-Voranmeldung?
+
+### Ergebnis
+1. **„Laufend“ bezeichnet die Art der Tätigkeit, nicht den Zeitpunkt der Buchung.** Die Gesetzesbegründung von 1989, auf die BFH und Gesetzgeber 2026 weiter abstellen, grenzt „laufende“ Geschäftsvorfälle gegen „die Einrichtung der Buchführung und die Abschlussarbeiten“ ab, nicht gegen alte Belege. Das BVerfG unterscheidet ebenso drei Abschnitte: Einrichtung der Buchführung, Verbuchung der täglichen Geschäftsvorfälle, Jahresabschluss. Keine der gelesenen Quellen nennt eine zeitliche Grenze; eine Entscheidung zum Nachbuchen vergangener Zeiträume durch Buchführungshelfer wurde nicht gefunden.
+2. **Aufholen gewöhnlicher Geschäftsvorfälle ist daher von der Ausnahme gedeckt** (Folgerung aus 1., keine Entscheidung dazu): Eingangs- und Ausgangsrechnungen, Zahlungen, Bankumsätze, Kasse vergangener Monate einzeln nach Beleg kontieren und buchen, in einer eingerichteten Buchführung.
+3. **Grenze beim abgelaufenen Geschäftsjahr.** Das BVerfG beschreibt die den steuerberatenden Berufen vorbehaltenen vorbereitenden Abschlussbuchungen als Buchungen, die „Geschäftsvorfälle, die im Laufe des Jahres nicht oder nicht entsprechend den steuerlichen Gewinnermittlungsvorschriften gebucht wurden, zu erfassen oder richtigzustellen“ haben; der BFH verlangt eine enge Auslegung des § 6 Nr. 4 a.F. (heute Abs. 1 Nr. 1). Wird ein ganzes abgelaufenes Jahr erst im Zuge des Jahresabschlusses gebucht, lässt sich das als Abschlussarbeit einordnen. Zurückhaltende Lesart: nur die belegten gewöhnlichen Geschäftsvorfälle einzeln buchen; keine Sammel- oder Schätzbuchungen, keine Korrektur- und Umbuchungen auf Grund steuerlicher Würdigung, keine Abgrenzungen, Bewertungen, Abschreibungen, Rückstellungen; danach Übergabe an den Steuerberater oder an das Unternehmen selbst.
+4. **Kontenplan: seit 01.09.2026 gedeckt.** § 6 Abs. 1 Nr. 1 nennt jetzt „das Anlegen von Kontenplänen“. Die Begründung stützt das darauf, dass „üblicherweise auf Standardkontenrahmen zurückgegriffen“ wird; bis 31.08.2026 war es eine Hilfe in Steuersachen, „für das bislang keine Ausnahme vorhanden ist“. Die übrige Einrichtung der Buchführung nennt die Vorschrift weiterhin nicht.
+5. **Eröffnungsbilanz: nicht gedeckt** (Folgerung). § 242 Abs. 1 Satz 1 HGB nennt sie einen „Abschluß“, und auf sie sind die Vorschriften über den Jahresabschluss entsprechend anzuwenden (Satz 2); § 1 Abs. 2 Nr. 2 StBerG zählt die Hilfe „bei der Aufstellung von Abschlüssen“ zur Hilfeleistung in Steuersachen, und § 6 Abs. 1 Nr. 1 nennt sie nicht. Aufstellen muss sie das Unternehmen selbst oder ein nach § 3 Befugter.
+6. **Abschlussbuchungen und Jahresabschluss: nicht gedeckt.** Gesetzesbegründung 1989 („Abschlußarbeiten“), BVerfG (vorbereitende Abschlussbuchungen „zu Recht den steuerberatenden Berufen vorbehalten“), BFH.
+7. **Umsatzsteuer-Voranmeldung: nicht gedeckt, auch nicht für aufgeholte Monate und auch nicht, wenn die Software sie automatisch erzeugt** (BFH II R 22/15, Leitsatz). Die Begründung zur Fassung 2026 sagt ausdrücklich, sie solle „auch künftig den Angehörigen der steuerberatenden Berufe vorbehalten bleiben“. Erlaubt bleibt das Buchen umsatzsteuerlich relevanter Geschäftsvorfälle (BFH ebenda) und die bloße Übermittlung (Begründung 2026). Für nachzuholende Voranmeldungen heißt das: erstellen muss sie das Unternehmen selbst (eigene Angelegenheit) oder ein Steuerberater; der Dienst darf buchen und übermitteln.
+8. **Lohn:** laufende Lohnabrechnung und Lohnsteuer-Anmeldung sind gedeckt; nicht der Lohnsteuer-Jahresausgleich im Betrieb und nicht Anträge in einem selbständigen Verwaltungsverfahren, etwa auf Erlass eines Verspätungszuschlags (BFH VII R 22/21).
+9. **Werbung:** § 8 Abs. 4 StBerG erlaubt den Personen nach § 6 Abs. 1 Nr. 1, „auf ihre Befugnisse zur Hilfeleistung in Steuersachen hin[zu]weisen und sich als Buchhalter [zu] bezeichnen“, ohne gegen das UWG zu verstoßen. Ein Angebot an Dritte darf also nicht den Eindruck erwecken, es umfasse Voranmeldung, Eröffnungsbilanz, Jahresabschluss oder Erklärungen.
+10. **Verantwortung:** Die qualifizierte Person muss nicht jede Buchung selbst ausführen; die „tatsächliche und rechtliche Verantwortung für die Ausführung des Auftrags“ muss aber bei ihr liegen (BT-Drs. 11/3915 S. 18 zur Formel „verantwortlich erbringen“). Die Fassung 2026 sagt „soweit das Erbringen dieser Tätigkeiten in der Verantwortung von Personen liegt“; nach der Begründung entspricht sie „inhaltlich weitestgehend“ der alten.
+
+### Rechtsgrundlagen
+- § 6 Abs. 1 Nr. 1 StBerG (Wortlaut oben unter „Die Norm“, am 27.11.2026 erneut gelesen, unverändert).
+- BT-Drs. 11/3915 (Gesetzentwurf Viertes Gesetz zur Änderung des Steuerberatungsgesetzes, Einführung des § 6 Nr. 4), S. 17: „Mit der Verwendung des Begriffs ‚Buchen laufender Geschäftsvorfälle‘ wird der Tatsache Rechnung getragen, daß die Kontierung die wichtigste Tätigkeit bei der Buchung laufender Geschäftsvorfälle darstellt“; „Aus der Beschränkung auf ‚laufende‘ Geschäftsvorfälle ergibt sich, daß weitergehende Tätigkeiten, wie die Einrichtung der Buchführung und die Abschlußarbeiten, nicht unter die Regelung der Nummer 4 fallen.“ S. 18: „Die Durchführung des Lohnsteuer-Jahresausgleichs im Betrieb und die Vorbereitung anderer Steueranmeldungen als der Lohnsteuer-Anmeldung werden dagegen von dieser Vorschrift nicht erfaßt.“ „Der Begriff ‚verantwortlich erbringen‘ bedeutet nicht, daß der Betreffende jede mit der zulässigen Hilfe verbundene Tätigkeit selbst ausüben muß. Jedoch muß die tatsächliche und rechtliche Verantwortung für die Ausführung des Auftrags bei einer Person liegen, die die geforderte Qualifikation [...] besitzt.“
+- BVerfG, Beschluss vom 18.06.1980, 1 BvR 697/77, BVerfGE 54, 301 (Buchführungsprivileg), Gründe B. II. 3. a): „Am Anfang steht im Zusammenhang mit der Betriebseröffnung die Einrichtung der Buchführung. Danach folgen als regelmäßig wiederkehrende Tätigkeiten die Aufzeichnung der täglichen Geschäftsvorfälle sowie die Aufnahme des Inventars und die Zusammenfassung der Aufzeichnungen eines Wirtschaftsjahres zu einem Jahresabschluß“; Tenor zur „Kontierung der Belege aus der laufenden Buchführung (Verbuchung der täglichen Geschäftsvorfälle)“; zu den vorbereitenden Abschlussbuchungen: „Deren Zweck ist es, Geschäftsvorfälle, die im Laufe des Jahres nicht oder nicht entsprechend den steuerlichen Gewinnermittlungsvorschriften gebucht wurden, zu erfassen oder richtigzustellen“, sie sind „als Teil der Abschlußarbeiten zu Recht den steuerberatenden Berufen vorbehalten“. Zweifelsfälle beim Kontieren kann der Buchführungshelfer erkennen und „dann Weisungen des Auftraggebers oder dessen steuerlichen Beraters einzuholen“. (Die abweichende Meinung im selben Band ist nicht tragend.)
+- BVerfG, Beschluss vom 27.01.1982, 1 BvR 807/80, BVerfGE 59, 302: laufende Lohnbuchhaltung; nur nach der Wiedergabe in BFH VII R 22/21 gelesen.
+- BFH, Urteil vom 07.06.2017, II R 22/15, Leitsatz: „Die in § 6 Nr. 4 StBerG genannten Personen sind auch dann nicht zur Erstellung von Umsatzsteuervoranmeldungen berechtigt, wenn diese aufgrund des verwendeten Buchführungsprogramms automatisch erfolgt.“ Gründe II. 1. f): „Sie sind zur Buchung laufender Geschäftsvorfälle auch befugt, soweit diese die Umsatzsteuer berühren. Sie sind lediglich nicht dazu berechtigt, aufgrund der Ergebnisse der Buchführung die Umsatzsteuervoranmeldungen zu erstellen.“ Die Fassung mit „16 Wochenstunden“ und „verantwortlich durch Personen“ stammt danach aus Art. 1 Nr. 5 des Gesetzes vom 24.06.2000 (BGBl I 2000, 874).
+- BFH, Urteil vom 16.04.2024, VII R 22/21, Leitsatz 1: „§ 6 Nr. 4 des Steuerberatungsgesetzes (StBerG) ist entsprechend seinem Wortlaut und unter Berücksichtigung der mit der Vorschrift verfolgten Zielsetzung und Entstehungsgeschichte eng auszulegen und auf die gesetzlich beschriebenen Tätigkeiten zu beschränken.“ Gründe: „Die damit im Zusammenhang stehenden Tätigkeiten sind nicht eingeschlossen.“ Das BVerfG habe unterschieden zwischen Steuerberatung, „wozu die Einrichtung der Buchführung mit einem Kontenplan und die Aufstellung des Jahresabschlusses zählen, und der Verbuchung der laufenden Geschäftsvorfälle andererseits“.
+- BT-Drs. 21/4550 (Regierungsentwurf, 12.03.2026) und wortgleich BT-Drs. 21/6002 (Fraktionsentwurf, 19.05.2026, aus dem das Gesetz vom 29.06.2026 hervorging), Begründung S. 67 zu § 6 Abs. 1 Nr. 1: „entspricht inhaltlich weitestgehend dem bisherigen § 6 Nummer 4 StBerG. Ergänzend zu dem bisherigen Regelungsumfang soll das Anlegen von Kontenplänen künftig ebenfalls vom Verbot der unbefugten Hilfeleistung in Steuersachen ausgenommen werden. Beim Anlegen von Kontenplänen wird üblicherweise auf Standardkontenrahmen zurückgegriffen.“ S. 42 f.: Die Umsatzsteuer-Voranmeldung sei keine Tätigkeit „einfacher Art“ und solle „auch künftig den Angehörigen der steuerberatenden Berufe vorbehalten bleiben“; „Anders liegt der Fall bei der bloßen Übermittlung der Umsatzsteuer-Voranmeldung“, die „unter den Voraussetzungen des § 87d AO auch von Dritten vorgenommen werden darf“; das Anlegen von Kontenplänen sei eine Hilfe in Steuersachen, „für das bislang keine Ausnahme vorhanden ist“.
+- § 242 Abs. 1 HGB: „Der Kaufmann hat zu Beginn seines Handelsgewerbes und für den Schluß eines jeden Geschäftsjahrs einen das Verhältnis seines Vermögens und seiner Schulden darstellenden Abschluß (Eröffnungsbilanz, Bilanz) aufzustellen. Auf die Eröffnungsbilanz sind die für den Jahresabschluß geltenden Vorschriften entsprechend anzuwenden, soweit sie sich auf die Bilanz beziehen.“
+- § 8 StBerG: Abs. 2 Satz 2, das Verbot der Werbung um Einzelaufträge „gilt nicht für die Durchführung der Tätigkeiten nach § 6 Absatz 1 Nummer 1“; Abs. 4 (Hinweis auf Befugnisse, Bezeichnung „Buchhalter“, UWG).
+- Bundessteuerberaterkammer, Stellungnahme vom 08.04.2026 zum Entwurf (Berufsverband, keine amtliche Quelle): begrüßt, dass die Voranmeldung nicht freigegeben wird, und schließt sich „den überzeugenden Ausführungen in der Gesetzesbegründung auf den Seiten 42 f.“ an; lehnte die Freigabe des Anlegens von Kontenplänen ab (vom Gesetzgeber nicht übernommen).
+- Sekundär, Merkblätter der IHK Reutlingen (Stand Juni 2008) und der IHK Dresden (Stand 2023, alte Fassung): Vorbehalten sind „Aufstellung des Jahresabschlusses (Bilanz, Gewinn- und Verlustrechnung) und Vornahme der vorbereitenden Abschlussbuchungen“; „Zulässig sind nur Buchführungsarbeiten im Rahmen einer bereits eingerichteten Buchhaltung.“ Beide sagen nichts zu vergangenen Zeiträumen.
+
+### Anwendung
+Muster-Buchungsdienst übernimmt im März 2027 die Muster GmbH, deren Belege seit Oktober 2026 unbearbeitet sind; die Voranmeldungen Oktober 2026 bis Februar 2027 fehlen.
+
+- Kontenplan nach Standardkontenrahmen anlegen, die Belege Januar und Februar 2027 einzeln kontieren und buchen: gedeckt.
+- Voranmeldungen Oktober bis Februar: der Geschäftsführer der Muster GmbH erstellt und verantwortet sie selbst, oder ein Steuerberater; Muster-Buchungsdienst darf sie übermitteln, nicht erstellen.
+- Jahresabschluss 2026 mit Abgrenzungen, Abschreibungen, Rückstellungen: nicht gedeckt.
+- War die Muster GmbH im Oktober 2026 neu gegründet: Eröffnungsbilanz nicht durch den Dienst.
+
+## Quellen
+- § 1 StBerG, Anwendungsbereich, https://www.gesetze-im-internet.de/stberg/__1.html, abgerufen am 23.11.2026
+- § 2 StBerG, Geschäftsmäßige Hilfeleistung, https://www.gesetze-im-internet.de/stberg/__2.html, abgerufen am 23.11.2026
+- § 3 StBerG, Befugnis zu unbeschränkter Hilfeleistung in Steuersachen, https://www.gesetze-im-internet.de/stberg/__3.html, abgerufen am 23.11.2026
+- § 4 StBerG, Lohnsteuerhilfevereine, https://www.gesetze-im-internet.de/stberg/__4.html, abgerufen am 23.11.2026
+- § 5 StBerG, Verbot der unbefugten Hilfeleistung in Steuersachen, Missbrauch von Berufsbezeichnungen, https://www.gesetze-im-internet.de/stberg/__5.html, abgerufen am 23.11.2026
+- § 6 StBerG, Ausnahmen vom Verbot der unbefugten Hilfeleistung in Steuersachen, https://www.gesetze-im-internet.de/stberg/__6.html, abgerufen am 23.11.2026
+- Steuerberatungsgesetz, Gesamtausgabe mit Standangabe und Inhaltsübersicht, https://www.gesetze-im-internet.de/stberg/BJNR013010961.html, abgerufen am 23.11.2026
+- Bundesgesetzblatt 2026 I Nr. 197, Neuntes Gesetz zur Änderung von Vorschriften im Steuerberatungsrecht sowie im Steuerrecht vom 29.06.2026, Artikel 1 Nr. 2 und 4, Artikel 13, https://www.recht.bund.de/bgbl/1/2026/197/regelungstext.pdf?__blob=publicationFile, abgerufen am 23.11.2026
+- BFH, Beschluss vom 08.10.2010, II B 111/10, https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201050736/, abgerufen am 23.11.2026
+- Sekundärquelle: buzer.de, § 2 StBerG, Vergleich der Fassungen zum 01.09.2026, https://www.buzer.de/gesetz/1665/al242874-0.htm, abgerufen am 23.11.2026
+- § 6 StBerG (erneut), https://www.gesetze-im-internet.de/stberg/__6.html, abgerufen am 27.11.2026
+- § 8 StBerG, Werbung, https://www.gesetze-im-internet.de/stberg/__8.html, abgerufen am 27.11.2026
+- § 1 StBerG (erneut), https://www.gesetze-im-internet.de/stberg/__1.html, abgerufen am 27.11.2026
+- § 242 HGB, Pflicht zur Aufstellung, https://www.gesetze-im-internet.de/hgb/__242.html, abgerufen am 27.11.2026
+- BT-Drs. 11/3915, Gesetzentwurf der Bundesregierung, Viertes Gesetz zur Änderung des Steuerberatungsgesetzes, S. 5 f., 17, 18, https://dserver.bundestag.de/btd/11/039/1103915.pdf, abgerufen am 27.11.2026
+- BT-Drs. 21/4550, Gesetzentwurf der Bundesregierung, Neuntes Gesetz zur Änderung des Steuerberatungsgesetzes, S. 40, 42 f., 57, 67, https://dserver.bundestag.de/btd/21/045/2104550.pdf, abgerufen am 27.11.2026
+- BT-Drs. 21/6002, Gesetzentwurf der Fraktionen CDU/CSU und SPD, Neuntes Gesetz zur Änderung von Vorschriften im Steuerberatungsrecht sowie im Steuerrecht, S. 1, 42 f., 67, https://dserver.bundestag.de/btd/21/060/2106002.pdf, abgerufen am 27.11.2026
+- BT-Drs. 19/27670 (Reform 2022), Textsuche nach § 6 Nr. 4, https://dserver.bundestag.de/btd/19/276/1927670.pdf, abgerufen am 27.11.2026
+- BVerfG, Beschluss vom 18.06.1980, 1 BvR 697/77, BVerfGE 54, 301, Volltext (Sammlung der Universität Bern, nicht amtlich), https://www.servat.unibe.ch/dfr/bv054301.html, abgerufen am 27.11.2026
+- BFH, Urteil vom 07.06.2017, II R 22/15, https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201710165/, abgerufen am 27.11.2026
+- BFH, Urteil vom 16.04.2024, VII R 22/21, https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202410119/, abgerufen am 27.11.2026
+- Bundessteuerberaterkammer, Stellungnahme vom 08.04.2026 zum Entwurf eines Neunten Gesetzes zur Änderung des Steuerberatungsgesetzes, Anschreiben S. 2, Stellungnahme S. 19 bis 24, https://www.bstbk.de/downloads/bstbk/presse-und-kommunikation/stellungnahmen/BStBK_2026-14_2026-04-08_Stellungnahme_9._StBAEndG.pdf, abgerufen am 27.11.2026
+- § 34 AO, Pflichten der gesetzlichen Vertreter und der Vermögensverwalter, https://www.gesetze-im-internet.de/ao_1977/__34.html, abgerufen am 27.11.2026
+- § 35 GmbHG, Vertretung der Gesellschaft, https://www.gesetze-im-internet.de/gmbhg/__35.html, abgerufen am 27.11.2026
+- § 316 HGB, Pflicht zur Prüfung, https://www.gesetze-im-internet.de/hgb/__316.html, abgerufen am 27.11.2026
+- Sekundärquelle: IHK Reutlingen, Merkblatt „Tätigkeiten im Bereich der selbstständigen Buchführungshilfe“, Stand Juni 2008, https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/Recht_und_Steuern/Gewerberecht/Buchfuehrung.pdf, abgerufen am 27.11.2026
+- Sekundärquelle: IHK Dresden, Merkblatt „Buchführungsservice und Kontierung“, Stand 2023, https://www.ihk.de/blueprint/servlet/resource/blob/5920580/79fd1414f835d4d2944ab9ea276baa03/buchfuehrungsservice-und-kontierung-data.pdf, abgerufen am 27.11.2026

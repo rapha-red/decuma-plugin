@@ -1,0 +1,5 @@
+# Rechtliche Grundlagen
+
+* [Führungsholding und Vorsteuerabzug](/legal/fuehrungsholding-vorsteuerabzug.md) - Warum eine reine Finanzholding umsatzsteuerlich kein Unternehmer ist und was eine Holding tun muss, um Vorsteuer abziehen zu dürfen.
+* [Größenklassen nach §§ 267, 267a HGB](/legal/groessenklassen-hgb.md) - Schwellenwerte für Kleinst-, kleine, mittelgroße und große Kapitalgesellschaften nach §§ 267, 267a HGB mit der Zwei-Stichtage-Regel, warum daran Publizität, Prüfungspflicht und Ordnungsgeldhöhe hängen und wann eine Holding vom Kleinst-Status ausgeschlossen ist.
+* [StBerG Selbstbucher-Grenze](/legal/stberg-selbstbucher-grenze.md) - Warum eine GmbH ihre Buchführung und Steuererklärungen ohne Steuerberater erledigen darf (§ 2 Abs. 2 StBerG, Wortlaut der §§ 2 bis 6 in der seit 01.09.2026 geltenden Fassung), und was das nicht abdeckt: verbundene Gesellschaften, Kontieren und Software für Dritte; was ein Buchhalter nach § 6 Abs. 1 Nr. 1 für Dritte darf, auch beim Nachbuchen vergangener Monate (Kontenplan ja; Eröffnungsbilanz, Abschluss, Umsatzsteuer-Voranmeldung nein).
