@@ -2,9 +2,9 @@
 
 ## 2026-12-03
 * **Stand**: `buchfuehrung/belegfunktion-und-aufbewahrung.md`
+* **Stand**: `buchfuehrung/hardware-gwg-nutzungsdauer.md`
 
 ## 2026-12-02
-* **Stand**: `buchfuehrung/hardware-gwg-nutzungsdauer.md`
 * **Stand**: `foundation/name-des-unternehmers-im-elster-datensatz.md`
 
 ## 2026-12-01
