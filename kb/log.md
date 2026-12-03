@@ -1,12 +1,14 @@
 # Änderungsprotokoll
 
+## 2026-12-03
+* **Stand**: `buchfuehrung/belegfunktion-und-aufbewahrung.md`
+
 ## 2026-12-02
 * **Stand**: `buchfuehrung/hardware-gwg-nutzungsdauer.md`
 * **Stand**: `foundation/name-des-unternehmers-im-elster-datensatz.md`
 
 ## 2026-12-01
 * **Stand**: `banking/zahlungsabgleich-und-offene-posten.md`
-* **Stand**: `buchfuehrung/belegfunktion-und-aufbewahrung.md`
 * **Stand**: `foundation/steuerliche-identifikationsmerkmale.md`
 * **Stand**: `jahresabschluss/anlagenverzeichnis-und-afa.md`
 * **Stand**: `jahresabschluss/koerperschaftsteuer-erklaerung.md`
