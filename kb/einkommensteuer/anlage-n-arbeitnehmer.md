@@ -17,7 +17,7 @@ status: stable
 - **Tagespauschale Homeoffice:** 6 Euro je Kalendertag, höchstens 1.260 Euro im Jahr, 2025 und 2026 gleich.
 - **Jede Person hat ihre eigene Anlage N.** Werbungskosten werden je Person gerechnet, auch bei Zusammenveranlagung.
 
-Einordnung in den Rechenweg: [Überblick und Veranlagung](ueberblick-und-veranlagung.md), Zeile 1 des Schemas. Dieselben Regeln bei Gewinneinkünften: [Häusliches Arbeitszimmer und Tagespauschale](arbeitszimmer-und-tagespauschale.md); Renten ohne Lohnsteuerbescheinigung: Anlage R.
+Einordnung in den Rechenweg: [Überblick und Veranlagung](ueberblick-und-veranlagung.md), Zeile 1 des Schemas. Dieselben Regeln bei Gewinneinkünften: [Häusliches Arbeitszimmer und Tagespauschale](arbeitszimmer-und-tagespauschale.md); Renten ohne Lohnsteuerbescheinigung: [Anlage R](anlage-r-renten.md).
 
 ## Rechtsgrundlagen
 
@@ -38,7 +38,7 @@ Nummern nach dem Muster für den Ausdruck der elektronischen Lohnsteuerbescheini
 | 17, 18 | Steuerfreie Arbeitgeberleistungen, die auf die Entfernungspauschale anzurechnen sind; pauschal mit 15 Prozent besteuerte Leistungen für Fahrten zur ersten Tätigkeitsstätte | Anlage N Zeile 51 | mindern die Entfernungspauschale, höchstens bis 0 Euro |
 | 20 | Steuerfreie Verpflegungszuschüsse bei Auswärtstätigkeit | Anlage N Zeile 77 | mindern die Verpflegungspauschalen |
 | 21 | Steuerfreie Arbeitgeberleistungen bei doppelter Haushaltsführung | Anlage N-Doppelte Haushaltsführung Zeile 34 | mindern diese Werbungskosten |
-| 22 a, b | Arbeitgeberanteil oder -zuschuss zur gesetzlichen Rentenversicherung; an berufsständische Versorgungseinrichtungen | Anlage Vorsorgeaufwand, Zeilen 4 bis 10 | siehe Sonderausgaben, Vorsorge, Kinder |
+| 22 a, b | Arbeitgeberanteil oder -zuschuss zur gesetzlichen Rentenversicherung; an berufsständische Versorgungseinrichtungen | Anlage Vorsorgeaufwand, Zeilen 4 bis 10 | siehe [Sonderausgaben, Vorsorge, Kinder](sonderausgaben-vorsorge-kinder.md) |
 | 23 a, b | Arbeitnehmeranteil zur gesetzlichen Rentenversicherung; an berufsständische Versorgungseinrichtungen | Anlage Vorsorgeaufwand, Zeilen 4 bis 10 | wie vor |
 | 24 a bis c | Steuerfreie Arbeitgeberzuschüsse zur gesetzlichen und privaten Krankenversicherung und zur gesetzlichen Pflegeversicherung | Anlage Vorsorgeaufwand | mindern die abziehbaren Beiträge |
 | 25, 26 | Arbeitnehmerbeiträge zur gesetzlichen Krankenversicherung und zur sozialen Pflegeversicherung | Anlage Vorsorgeaufwand, Zeilen 11 bis 48 | Sonderausgaben |

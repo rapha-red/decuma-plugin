@@ -18,7 +18,7 @@ status: stable
 - Ohne übermittelte oder erfasste Erklärung für das Jahr wird nicht verglichen (sonst würde gegen eine leere Erklärung verglichen). Die Einspruchsfrist läuft trotzdem und wird angezeigt.
 - Ob eine Abweichung angreifbar ist und welcher Weg der richtige ist, ist eine Einzelfallfrage; das Produkt nennt Wege und Fristende und entscheidet nicht.
 
-Ergänzt Steuerbescheid prüfen, Einspruch und Aussetzung der Vollziehung um die Einkommensteuer. Dort stehen die allgemeinen Regeln, die hier gelten und nicht wiederholt werden: Bekanntgabe und Einspruchsfrist, Vorbehalt der Nachprüfung und Vorläufigkeit, die drei Wege (Einspruch, schlichte Änderung, Antrag nach § 164 Abs. 2 AO) und die Regel „folgt aus Zeile“. Rechenschema, Tarif, Solidaritätszuschlag und Kirchensteuer: [Einkommensteuer, Überblick und Veranlagung](ueberblick-und-veranlagung.md). Zusammenveranlagung: Zusammenveranlagung und Einzelveranlagung.
+Ergänzt Steuerbescheid prüfen, Einspruch und Aussetzung der Vollziehung um die Einkommensteuer. Dort stehen die allgemeinen Regeln, die hier gelten und nicht wiederholt werden: Bekanntgabe und Einspruchsfrist, Vorbehalt der Nachprüfung und Vorläufigkeit, die drei Wege (Einspruch, schlichte Änderung, Antrag nach § 164 Abs. 2 AO) und die Regel „folgt aus Zeile“. Rechenschema, Tarif, Solidaritätszuschlag und Kirchensteuer: [Einkommensteuer, Überblick und Veranlagung](ueberblick-und-veranlagung.md). Zusammenveranlagung: [Zusammenveranlagung und Einzelveranlagung](zusammenveranlagung.md).
 
 ## Rechtsgrundlagen
 
@@ -33,7 +33,7 @@ Ergänzt Steuerbescheid prüfen, Einspruch und Aussetzung der Vollziehung um die
 Daraus (Folgerung der Wissensbasis): Solidaritätszuschlag und Kirchensteuer sind Folgezeilen. Weichen sie nur ab, weil ihre Bemessungsgrundlage abweicht, liegt die Ursache in der Einkommensteuer, und dort, nicht beim Zuschlag, setzt ein Rechtsbehelf an.
 
 ### Zusammenveranlagung und Bekanntgabe
-- § 155 Abs. 3 Satz 1 AO: „Schulden mehrere Steuerpflichtige eine Steuer als Gesamtschuldner, so können gegen sie zusammengefasste Steuerbescheide ergehen.“ Zusammen veranlagte Ehegatten sind Gesamtschuldner (§ 44 Abs. 1 AO, Zitat in Zusammenveranlagung).
+- § 155 Abs. 3 Satz 1 AO: „Schulden mehrere Steuerpflichtige eine Steuer als Gesamtschuldner, so können gegen sie zusammengefasste Steuerbescheide ergehen.“ Zusammen veranlagte Ehegatten sind Gesamtschuldner (§ 44 Abs. 1 AO, Zitat in [Zusammenveranlagung](zusammenveranlagung.md)).
 - § 122 Abs. 7 AO: Betreffen Verwaltungsakte Ehegatten oder Lebenspartner, „so reicht es für die Bekanntgabe an alle Beteiligten aus, wenn ihnen eine Ausfertigung unter ihrer gemeinsamen Anschrift übermittelt wird“; bei Bereitstellung zum Datenabruf reicht die Bereitstellung an einen der beiden, wenn er informiert wurde und keiner einen Antrag nach § 122a Abs. 2 gestellt hat. „Die Verwaltungsakte sind den Beteiligten einzeln bekannt zu geben, soweit sie dies beantragt haben oder soweit der Finanzbehörde bekannt ist, dass zwischen ihnen ernstliche Meinungsverschiedenheiten bestehen.“
 - Einspruchsfrist ein Monat nach Bekanntgabe (§ 355 Abs. 1 AO); Berechnung in Steuerbescheid prüfen, Abschnitt „Anwendung“. Bei einer gemeinsamen Ausfertigung gilt derselbe Tag der Bekanntgabe für beide Ehegatten, also dasselbe Fristende (Folgerung aus § 122 Abs. 7 Satz 1 AO).
 

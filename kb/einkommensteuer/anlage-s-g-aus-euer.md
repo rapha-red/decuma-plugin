@@ -20,7 +20,7 @@ In einem Satz: Die Anlage S und die Anlage G rechnen nichts aus; sie übernehmen
 - Freiberufliche Gewinne unterliegen nicht der Gewerbesteuer; für sie gibt es keine Ermäßigung nach § 35 EStG.
 - Umsatzsteuer und Kleinunternehmerregelung sind ein eigenes Thema: [Kleinunternehmer nach § 19 UStG](../umsatzsteuer/kleinunternehmer-19-ustg.md), Umsatzsteuererklärung für das Kalenderjahr.
 
-Einordnung in den Rechenweg: [Überblick und Veranlagung](ueberblick-und-veranlagung.md), Zeile 1 des Schemas und Zeile 7 der Steuerberechnung. Gewinnermittlung: [EÜR und Anlage AVEÜR](../jahresabschluss/euer-und-anlage-aveuer.md). Mehrere Betriebe einer Person: Unternehmer mit mehreren Betrieben. Zeilennummern nach der ELSTER-Jahresdokumentation zur Einkommensteuererklärung 2025; durchgerechnet in Beispiel Muster-Haushalt 2025, erweitert.
+Einordnung in den Rechenweg: [Überblick und Veranlagung](ueberblick-und-veranlagung.md), Zeile 1 des Schemas und Zeile 7 der Steuerberechnung. Gewinnermittlung: [EÜR und Anlage AVEÜR](../jahresabschluss/euer-und-anlage-aveuer.md). Mehrere Betriebe einer Person: Unternehmer mit mehreren Betrieben. Zeilennummern nach der ELSTER-Jahresdokumentation zur Einkommensteuererklärung 2025; durchgerechnet in [Beispiel Muster-Haushalt 2025, erweitert](beispiel-muster-haushalt-2025-erweitert.md).
 
 ## Rechtsgrundlagen
 
@@ -124,7 +124,7 @@ Die Zeilen 7 bis 9 nennt die Jahresdokumentation nicht eigens. Sie führt den Ko
 - Elektronische Übermittlung der Erklärung, "wenn Einkünfte nach § 2 Absatz 1 Satz 1 Nummer 1 bis 3 erzielt werden und es sich nicht um einen der Veranlagungsfälle gemäß § 46 Absatz 2 Nummer 2 bis 8 handelt" (§ 25 Abs. 4 EStG), und der Anlage EÜR (§ 60 Abs. 4 EStDV), jeweils mit Härtefallregel. Die Pflicht greift nicht bei Arbeitnehmern, deren Nebeneinkünfte 410 Euro nicht übersteigen (Anleitung 2025).
 - Abgabefrist bei Pflicht für 2025: 31.07.2026 ohne Berater (siehe [Überblick](ueberblick-und-veranlagung.md)).
 - Vorauszahlungen zum 10. März, 10. Juni, 10. September und 10. Dezember nach der letzten Veranlagung, wenn sie mindestens 400 Euro im Jahr betragen (§ 37 Abs. 1, 3 und 5 EStG); siehe [Vorauszahlungen der natürlichen Person](vorauszahlungen-natuerliche-person.md).
-- Vorsorgeaufwendungen ohne Arbeitgeberbeiträge: Höchstbetrag 2.800 Euro für sonstige Vorsorge (§ 10 Abs. 4 Satz 1 EStG); Basisbeiträge darüber hinaus voll. Siehe Sonderausgaben, Vorsorge, Kinder.
+- Vorsorgeaufwendungen ohne Arbeitgeberbeiträge: Höchstbetrag 2.800 Euro für sonstige Vorsorge (§ 10 Abs. 4 Satz 1 EStG); Basisbeiträge darüber hinaus voll. Siehe [Sonderausgaben, Vorsorge, Kinder](sonderausgaben-vorsorge-kinder.md).
 
 ### Verlust aus dem Betrieb
 - Ein Verlust mindert die Summe der Einkünfte des Jahres (§ 2 Abs. 3 EStG), bei Zusammenveranlagung die gemeinsame. Ein nicht ausgeglichener Rest geht in den Verlustabzug nach § 10d EStG (hier nur genannt).

@@ -30,6 +30,8 @@ A Meldung is named `ustva-<jahr>-<mm>` (month) or `ustva-<jahr>-Q<n>` (quarter),
 
 ## 2. Open work of the period
 
+Start with the list of open questions (the query question.groups, `operate-decuma`): open Rückfragen of the books (how the books start, a tax payment made before the Mandant began) count as open Vorgänge of the Meldung. Answer each one with the Command its row names from what the person has told you; ask only for what is missing.
+
 ```sh
 decuma filing.get --meldung ustva-2026-06 --output json > meldung.json
 ```

@@ -1,8 +1,28 @@
 # Änderungsprotokoll
 
+## 2026-12-07
+* **Stand**: `einkommensteuer/anlage-kap.md`
+* **Stand**: `einkommensteuer/anlage-r-renten.md`
+* **Stand**: `einkommensteuer/anlage-v-vermietung.md`
+* **Stand**: `einkommensteuer/beispiel-muster-haushalt-2025-erweitert.md`
+* **Stand**: `einkommensteuer/beispiel-muster-haushalt-2025.md`
+* **Stand**: `einkommensteuer/beispiel-rentnerin-2025.md`
+* **Stand**: `einkommensteuer/interview-merkmale-und-fragen.md`
+* **Stand**: `einkommensteuer/sonderausgaben-vorsorge-kinder.md`
+* **Stand**: `einkommensteuer/werbungskosten-nach-berufsgruppe.md`
+* **Stand**: `einkommensteuer/zusammenveranlagung.md`
+* **Stand**: `umsatzsteuer/ustva-2027-vordruck.md`
+
+## 2026-12-05
+* **Stand**: `buchfuehrung/hardware-gwg-nutzungsdauer.md`
+* **Stand**: `foundation/abgabe-ohne-einzelfreigabe.md`
+* **Stand**: `umsatzsteuer/reverse-charge-eingangsleistungen.md`
+
+## 2026-12-04
+* **Stand**: `einkommensteuer/reisekosten-als-betriebsausgabe.md`
+
 ## 2026-12-03
 * **Stand**: `buchfuehrung/belegfunktion-und-aufbewahrung.md`
-* **Stand**: `buchfuehrung/hardware-gwg-nutzungsdauer.md`
 
 ## 2026-12-02
 * **Stand**: `foundation/name-des-unternehmers-im-elster-datensatz.md`
@@ -16,7 +36,6 @@
 * **Stand**: `umsatzsteuer/dauerfristverlaengerung.md`
 * **Stand**: `umsatzsteuer/kleinunternehmer-19-ustg.md`
 * **Stand**: `umsatzsteuer/rechnungsanforderungen-vorsteuer.md`
-* **Stand**: `umsatzsteuer/reverse-charge-eingangsleistungen.md`
 * **Stand**: `umsatzsteuer/rundung-und-berechnung-voranmeldung.md`
 * **Stand**: `umsatzsteuer/saas-erloese-und-stripe.md`
 * **Stand**: `umsatzsteuer/soll-und-istversteuerung.md`
@@ -33,7 +52,6 @@
 ## 2026-11-29
 * **Stand**: `accounting/konten-je-funktion-skr03-skr04.md`
 * **Stand**: `einkommensteuer/betriebsausgaben-abzugsbeschraenkungen.md`
-* **Stand**: `einkommensteuer/reisekosten-als-betriebsausgabe.md`
 * **Stand**: `umsatzsteuer/hotelrechnung-uebernachtung-und-nebenleistungen.md`
 
 ## 2026-11-28

@@ -76,13 +76,13 @@ Zu versteuerndes Einkommen (R 2 Abs. 1 EStR, Zeilen der Richtlinie):
 
 | Zeile | Schritt | Norm | kb-Dokument |
 |---|---|---|---|
-| 1, 2 | Summe der Einkünfte aus den Einkunftsarten | § 2 Abs. 1 bis 3 EStG | [Anlage N](anlage-n-arbeitnehmer.md), Anlage V, Anlage R, [Anlage S und G](anlage-s-g-aus-euer.md) |
+| 1, 2 | Summe der Einkünfte aus den Einkunftsarten | § 2 Abs. 1 bis 3 EStG | [Anlage N](anlage-n-arbeitnehmer.md), [Anlage V](anlage-v-vermietung.md), [Anlage R](anlage-r-renten.md), [Anlage S und G](anlage-s-g-aus-euer.md) |
 | 3 | - Altersentlastungsbetrag | § 24a EStG | |
-| 4 | - Entlastungsbetrag für Alleinerziehende | § 24b EStG | Sonderausgaben, Vorsorge, Kinder |
+| 4 | - Entlastungsbetrag für Alleinerziehende | § 24b EStG | [Sonderausgaben, Vorsorge, Kinder](sonderausgaben-vorsorge-kinder.md) |
 | 5 | - Freibetrag für Land- und Forstwirte | § 13 Abs. 3 EStG | |
 | 7 | = Gesamtbetrag der Einkünfte | § 2 Abs. 3 EStG | |
 | 8 | - Verlustabzug | § 10d EStG | |
-| 9 | - Sonderausgaben | §§ 10, 10a, 10b, 10c EStG | Sonderausgaben, Vorsorge, Kinder |
+| 9 | - Sonderausgaben | §§ 10, 10a, 10b, 10c EStG | [Sonderausgaben, Vorsorge, Kinder](sonderausgaben-vorsorge-kinder.md) |
 | 10 | - außergewöhnliche Belastungen | §§ 33 bis 33b EStG | wie vor |
 | 12 | + Erstattungsüberhänge | § 10 Abs. 4b Satz 3 EStG | |
 | 14 | = Einkommen | § 2 Abs. 4 EStG | |
@@ -127,7 +127,7 @@ Festzusetzende Einkommensteuer (R 2 Abs. 2 EStR):
 
 Dabei ist z für 2025 ein Zehntausendstel des 17.443 Euro übersteigenden Teils, für 2026 des 17.799 Euro übersteigenden Teils. Quelle 2025: § 32a in der Fassung des Einkommensteuer-Handbuchs 2025 und Art. 1 des Steuerfortentwicklungsgesetzes. Quelle 2026: geltende Fassung und Art. 2 desselben Gesetzes.
 
-**Splitting-Verfahren** (§ 32a Abs. 5 EStG): Bei zusammen veranlagten Ehegatten beträgt die tarifliche Einkommensteuer "das Zweifache des Steuerbetrags, der sich für die Hälfte ihres gemeinsam zu versteuernden Einkommens nach Absatz 1 ergibt". Als Rechenregel: Splittingsteuer = 2 * Grundtarif(abgerundet(zvE / 2)). Dasselbe Verfahren gilt für Verwitwete im Jahr nach dem Tod des Ehegatten und im Scheidungsjahr unter den Voraussetzungen des § 32a Abs. 6 EStG. Wahl der Veranlagungsart: Zusammenveranlagung und Einzelveranlagung.
+**Splitting-Verfahren** (§ 32a Abs. 5 EStG): Bei zusammen veranlagten Ehegatten beträgt die tarifliche Einkommensteuer "das Zweifache des Steuerbetrags, der sich für die Hälfte ihres gemeinsam zu versteuernden Einkommens nach Absatz 1 ergibt". Als Rechenregel: Splittingsteuer = 2 * Grundtarif(abgerundet(zvE / 2)). Dasselbe Verfahren gilt für Verwitwete im Jahr nach dem Tod des Ehegatten und im Scheidungsjahr unter den Voraussetzungen des § 32a Abs. 6 EStG. Wahl der Veranlagungsart: [Zusammenveranlagung und Einzelveranlagung](zusammenveranlagung.md).
 
 Testwerte Grundtarif, per Skript nach der Gesetzesformel gerechnet (zwei unabhängige Implementierungen, Dezimal- und Bruchrechnung, gleiche Ergebnisse) und am 24.11.2026 einzeln am Rechner des Bundesministeriums der Finanzen abgefragt (Maske "Berechnung der Einkommensteuer", "alleinstehend", Berechnungsjahr 2025 und 2026); alle Werte dieser Tabelle und alle Zonengrenzen darunter stimmen überein:
 
