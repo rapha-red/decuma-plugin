@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## 2026-12-08
+* **Stand**: `einkommensteuer/est-erklaerung-ausfuellen-und-elster-datensatz.md`
+
 ## 2026-12-07
 * **Stand**: `einkommensteuer/anlage-kap.md`
 * **Stand**: `einkommensteuer/anlage-r-renten.md`
