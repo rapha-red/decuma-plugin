@@ -1,10 +1,13 @@
 # Änderungsprotokoll
 
 ## 2026-12-08
+* **Stand**: `banking/kontoauszugsformate-camt-und-mt940.md`
+* **Stand**: `einkommensteuer/anlage-kap.md`
+* **Stand**: `einkommensteuer/anlage-n-arbeitnehmer.md`
 * **Stand**: `einkommensteuer/est-erklaerung-ausfuellen-und-elster-datensatz.md`
+* **Stand**: `einkommensteuer/werbungskosten-nach-berufsgruppe.md`
 
 ## 2026-12-07
-* **Stand**: `einkommensteuer/anlage-kap.md`
 * **Stand**: `einkommensteuer/anlage-r-renten.md`
 * **Stand**: `einkommensteuer/anlage-v-vermietung.md`
 * **Stand**: `einkommensteuer/beispiel-muster-haushalt-2025-erweitert.md`
@@ -12,7 +15,6 @@
 * **Stand**: `einkommensteuer/beispiel-rentnerin-2025.md`
 * **Stand**: `einkommensteuer/interview-merkmale-und-fragen.md`
 * **Stand**: `einkommensteuer/sonderausgaben-vorsorge-kinder.md`
-* **Stand**: `einkommensteuer/werbungskosten-nach-berufsgruppe.md`
 * **Stand**: `einkommensteuer/zusammenveranlagung.md`
 * **Stand**: `umsatzsteuer/ustva-2027-vordruck.md`
 
@@ -76,7 +78,6 @@
 * **Stand**: `buchfuehrung/eigenbeleg.md`
 * **Stand**: `buchfuehrung/kassenbuch-und-bargeld.md`
 * **Stand**: `einkommensteuer/abgrenzung-freier-beruf-und-gewerbe.md`
-* **Stand**: `einkommensteuer/anlage-n-arbeitnehmer.md`
 * **Stand**: `einkommensteuer/einkommensteuerbescheid-vergleich.md`
 * **Stand**: `jahresabschluss/bestandteile-und-fristen.md`
 * **Stand**: `jahresabschluss/feststellung-gewinnverteilung-personengesellschaft.md`
@@ -89,7 +90,6 @@
 * **Stand**: `verwaltung/gewinnausschuettung-gmbh.md`
 
 ## 2026-11-26
-* **Stand**: `banking/kontoauszugsformate-camt-und-mt940.md`
 * **Stand**: `einkommensteuer/ueberblick-und-veranlagung.md`
 * **Stand**: `jahresabschluss/abschlussbuchungen.md`
 * **Stand**: `jahresabschluss/beispiel-muster-gmbh-2026.md`
